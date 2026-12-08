@@ -1,0 +1,48 @@
+/* Studio Five Weddings design tokens, from the Branding Guidelines 2027 (Edition 6 / REVIEW).
+   Load the real font files for production use:
+   - Cormorant Garamond 500/600 — Google Fonts: https://fonts.google.com/specimen/Cormorant+Garamond
+   - Plus Jakarta Sans 400/500/600 — Google Fonts: https://fonts.google.com/specimen/Plus+Jakarta+Sans
+   - Aletheia Regular — supplied commercial font; verify licence (desktop/web/embedding/supplier) before use.
+     No public CDN substitute exists; fall back to Cormorant italic until the licensed webfont is supplied. */
+
+:root {
+  /* Colour: four tokens only. No tints, gradients or extra hues. */
+  --sfw-berry:    #BA176F;   /* Primary: brand recognition, headings, primary actions */
+  --sfw-blue:     #CADDF0;   /* Supporting: quiet secondary fields (Wine text on it, never reading text alone) */
+  --sfw-wine:     #42110F;   /* Dark support: body text, captions, detailed reading */
+  --sfw-neutral:  #FFF3FD;   /* Base: default reading surface, largest background area */
+
+  /* Type */
+  --sfw-font-heading: "Cormorant Garamond", Georgia, "Times New Roman", serif; /* 500-600, editorial headings */
+  --sfw-font-accent:  "Aletheia", "Cormorant Garamond", serif;                 /* Regular, short cursive phrases only */
+  --sfw-font-body:    "Plus Jakarta Sans", Arial, Helvetica, sans-serif;       /* 400 body, 500-600 labels/nav/actions */
+
+  --sfw-lh-heading: 1.10;      /* 100-115% */
+  --sfw-lh-body:    1.52;      /* 145-160% */
+
+  /* Website sizes (desktop; mobile values in brackets per brand book §04) */
+  --sfw-size-display: clamp(40px, 5vw, 80px);  /* desktop 64-80, mobile 40-48 */
+  --sfw-size-h1:      clamp(32px, 3.6vw, 56px); /* desktop 48-56, mobile 32-36 */
+  --sfw-size-h2:      clamp(24px, 2.6vw, 40px); /* desktop 32-40, mobile 24-28 */
+  --sfw-size-body:    18px;                     /* mobile 16-18 */
+  --sfw-size-caption: 14px;                     /* mobile 13-14 */
+
+  /* Layout */
+  --sfw-grid-margin: 64px;      /* 1440x810 deck canvas outer margin */
+  --sfw-logo-stacked-min:    160px; /* 35mm print */
+  --sfw-logo-horizontal-min: 200px; /* 45mm print */
+  --sfw-logo-symbol-min:     24px;  /* 6mm print */
+}
+
+/* Verified contrast pairs (§03) — use only these; do not invent new pairs. */
+/* Berry on Light Neutral        5.67:1  — normal text pass */
+/* Light Neutral on Berry        5.67:1  — normal text pass */
+/* Wine on Light Neutral        14.78:1  — normal text pass */
+/* Wine on Porcelain Blue       11.46:1  — normal text pass */
+/* Berry on Porcelain Blue       4.39:1  — large text only (18pt regular / 14pt bold) */
+/* Wine on Berry                 2.61:1  — no text, essential graphics only */
+/* Light Neutral on Porcelain Blue 1.29:1 — avoid entirely */
+
+.sfw-on-neutral { color: var(--sfw-wine); background: var(--sfw-neutral); }
+.sfw-on-berry   { color: var(--sfw-neutral); background: var(--sfw-berry); }
+.sfw-on-blue    { color: var(--sfw-wine); background: var(--sfw-blue); }

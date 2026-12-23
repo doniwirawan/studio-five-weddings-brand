@@ -1,8 +1,8 @@
 # Studio Five Weddings: Branding Guidelines 2027
 
-Markdown edition of *Studio Five Weddings Branding Guidelines 2027* (102 pages, 1440 × 810), Edition 6 / REVIEW: visual identity and brand communication. Page numbers in brackets point to the source PDF.
+Markdown edition of *Studio Five Weddings Branding Guidelines 2027* (102 pages, 1440 × 810), Edition 16 / REVIEW: visual identity and brand communication. Page numbers in brackets point to the source PDF.
 
-**Status.** Edition 6 is marked REVIEW. The updated palette, Aletheia accent font and retained original artwork are confirmed; logo revision and implementation guidance await sign-off. Treat anything marked "pending", "awaiting sign-off" or "review guidance" as not yet production-approved — flag it for the Weddings brand owner rather than treating it as final.
+**Status.** Edition 16 is marked REVIEW. The updated five-colour palette, Aletheia accent font and retained original artwork are confirmed. The logo family is selected — **P1 primary** (stacked) and **02 horizontal** — but still needs a physical/production proof before release. Treat anything marked "pending", "awaiting sign-off" or "review guidance" as not yet production-approved — flag it for the Weddings brand owner rather than treating it as final.
 
 **Scope.** For Weddings teams, designers and suppliers. Apply one consistent identity, voice and production standard.
 **Authority.** This book governs new Weddings work. Original artwork and written rules take precedence over a scaled example or mockup.
@@ -13,7 +13,7 @@ Markdown edition of *Studio Five Weddings Branding Guidelines 2027* (102 pages, 
 | Section | Heading to search for | PDF pages |
 |---|---|---|
 | Quick start | `## 00 / Quick start` | 2–3 |
-| Foundation & voice | `## 01 / Foundation & voice` | 4–10 |
+| Foundation, voice & architecture | `## 01 / Foundation, voice & architecture` | 4–10 |
 | Logo system | `## 02 / Logo system` | 11–20 |
 | Colour system | `## 03 / Colour system` | 21–32 |
 | Typography | `## 04 / Typography` | 33–38 |
@@ -46,13 +46,13 @@ Use the quick rule, the application for context and the specifications for exact
 
 ---
 
-## 01 / Foundation & voice
+## 01 / Foundation, voice & architecture
 
 ### The identity at a glance [4]
 
 **Warm. Assured. Thoughtfully curated.**
 
-- **Design principle:** Light space creates clarity. Berry Pink leads recognition. Porcelain Blue supports. Warm Wine carries quiet reading detail.
+- **Design principle:** Light space creates clarity. Mulberry leads recognition. Silk Blue supports. Rosewood carries quiet reading detail.
 - **Voice:** Assured, warm, experiential, energetic, trustworthy and attentive. Speak with care and useful detail.
 - **Visual system:** Cormorant / Aletheia / Jakarta.
 
@@ -60,9 +60,9 @@ Use the quick rule, the application for context and the specifications for exact
 
 | Aim | Meaning |
 |---|---|
-| Continuity | Retain the original symbol and Studio Five artwork. Use the descriptor revision and Berry `#BA176F`; confirm the master before production. |
+| Continuity | Retain the original symbol and Studio Five artwork. Use the descriptor revision and Mulberry `#BA176F`; confirm the master before production. |
 | A fresher expression | Use an editorial serif and short cursive phrases, open pale surfaces and real wedding imagery. |
-| A clear hierarchy | Berry leads recognition. Light Neutral gives space. Blue supports; Wine carries quiet detail. |
+| A clear hierarchy | Mulberry leads recognition. Blush gives space. Silk Blue supports; Rosewood carries quiet detail. |
 | One shared standard | Use the same logo, three font families, colour roles and spacing across digital, print and physical work. |
 
 ### A wedding agency, thoughtfully expressed [6]
@@ -77,12 +77,15 @@ Use the quick rule, the application for context and the specifications for exact
 - **Approach:** Listen carefully. Explain the next step. Consider the details. Bring energy without making the experience feel rushed.
 - **Delivery:** Translate the agreed brief into clear actions and thoughtful communications. Promise only what the team can deliver.
 
-### Naming and brand endorsement [8]
+### Naming and website endorsement [8]
 
-- **Full name:** Write *Studio Five Weddings* on first mention, proposals, contact details and formal communications. Use *Studio Five* only where the Weddings context is unmistakable.
-- **Descriptor:** *Weddings* is a descriptor, not the dominant name. Keep it subordinate in editorial headlines and crew-shirt applications.
-- **Related entities:** Mention a related entity only when relevant and authorised. Do not borrow Corp or Spaces logos, colours, typefaces or service claims.
-- **Naming hierarchy:** *Studio Five* is the name. *Weddings* remains subordinate. Use the complete supplied logo without retyping its lettering.
+- **The Weddings name:** Use *Studio Five Weddings* in formal copy. *Studio Five* remains the dominant name; *Weddings* is subordinate.
+- **Website footer only:** Use entity, links and endorsement zones. Link the lowercase *part of* label plus the original Group artwork to `studiofive.group`.
+- **A separate shared component:** Keep Group artwork separate from the Weddings logo and tagline. **Do not add the endorsement to decks or email signatures.**
+
+**Desktop footer / three zones:** entity logo (left) · EXPLORE + CONTACT link columns (middle) · *part of* + original Group artwork (right) · a legal row beneath (verified Weddings legal information / verified legal links).
+
+**Spec:** shared label in Inter Regular, 13 px / 1.2 line height, 6 px gap to the Group artwork. Group artwork is 136 px wide. Weddings logo is 224 px — an **optical starting size, not an inherited minimum.** Mobile stacking order and 24 px side padding: see [49]. Legal fields in every example are placeholders pending verification.
 
 ### Our six voice qualities [9]
 
@@ -111,38 +114,45 @@ Use all six qualities together. Context changes intensity; accuracy and care rem
 
 ## 02 / Logo system
 
-### Primary / stacked [11]
+### The retained logo, carefully revised [11]
 
-**Original symbol.** Use in compact contexts where the agency is already named. Preserve the supplied symbol geometry and colour. The retained logo carries the carefully revised Berry symbol, original Studio Five artwork and the Cormorant *Weddings* descriptor. Use the supplied revision intact; production sign-off is pending.
+**Default P1 primary:** original symbol, Studio Five signature and WEDDINGS descriptor, stacked. Use the logo alone first — the slogan lockup is a contextual option, not the default.
 
-### Logo family / revision studies [12]
+**Original symbol:** use in compact contexts where the agency is already named. Preserve the supplied symbol geometry and colour.
 
-Six variants: primary/colour, primary/white, horizontal/colour, horizontal/white, symbol/colour, symbol/white. Primary is the supplied revision; horizontal and reversed views are adaptation studies. Confirm each master before production.
+### The selected logo family [12]
+
+Six variants, default (no slogan) — use these first: **01 Primary / colour · 02 Primary / white · 03 Horizontal / colour · 04 Horizontal / white · 05 Symbol / colour · 06 Symbol / white.** The secondary slogan lockups are reserved for relevant contexts (see [15]).
 
 ### The right logo for the background [13]
 
 | Background | Use |
 |---|---|
-| Light Neutral | Berry colour artwork on a quiet, light field. |
-| Berry / primary | Supplied white monochrome artwork. |
-| Wine / limited use | White artwork; keep large Wine fields occasional. |
+| Blush | Mulberry colour artwork on a quiet, light field. |
+| Mulberry / primary | Supplied white monochrome artwork. |
+| Rosewood / limited use | White artwork; keep large Rosewood fields occasional. |
 
-### Primary logo construction [14]
+### Logo construction [14]
 
-- **Keep the geometry.** Use the original vector artwork. Preserve the symbol shape, overlaps, lettering, descriptor and internal proportions.
-- **No font recreation.** The legacy lettering is artwork. Aletheia is a brand typeface for new communications; it is not a replacement for the signature logo.
-- **Limit the revision.** Keep the original symbol and Studio Five artwork. Use Berry `#BA176F` and the Cormorant *Weddings* descriptor.
+Alignment and spacing measured from the supplied vector masters.
 
-### Horizontal logo / descriptor study [15]
+- **Primary stacked:** the vertical axis passes through the centre of the symbol; the signature crosses the lower symbol as drawn; WEDDINGS sits on the dashed baseline.
+- **Horizontal:** X is one symbol stroke in each master; the symbol-to-signature gap is about 2.0X edge to edge; the descriptor stays beneath the signature on its own baseline.
 
-- **Descriptor (Cormorant Garamond):** Keep *Weddings* visibly separate from the original Studio Five lettering. Preserve the supplied symbol and signature artwork.
-- **Tagline (Cormorant Garamond):** Use a compact visible gap and centre the tagline beneath the complete artwork. Treat the logo and tagline as one composed unit.
+Preserve the original geometry, lettering and spacing. Use the supplied artwork at any scale.
+
+### Optional slogan lockups / use with purpose [15]
+
+Use only when *Thoughtfully curated* adds meaning, such as a brand introduction or a considered closing moment.
+
+- **Default first:** use the plain logo for routine documents, navigation, signatures, merchandise and small placements. Do not add the slogan automatically.
+- **When the message adds value:** keep WEDDINGS, a fine separator and a smaller serif slogan together. Use one purposeful brand moment and check the final reading size.
 
 ### Clear space and minimum sizes [16]
 
-- **Clear space:** at least one symbol-stroke thickness around the complete logo, measured from its outermost flourish, not its text baseline.
-- **Minimum sizes:** 160 px wide (stacked) / 200 px (horizontal) / 24 px (standalone symbol) on screen; 35 mm / 45 mm / 6 mm respectively in print. These are starting sizes — test fine strokes, embroidery and viewing distance, and enlarge the artwork when the signature or descriptor closes up.
-- **Proofing:** centre the visible symbol, not its file canvas. Preserve clear space and inspect the final profile crop.
+- **Working clear space:** at least one symbol-stroke thickness around the complete logo, measured from its outermost flourish, not its text baseline.
+- **Proofing start points:** 160 px wide (stacked) / 200 px (horizontal) / 24 px (standalone symbol) on screen; 35 mm / 45 mm / 6 mm respectively in print. These are starting sizes — test fine strokes, embroidery and viewing distance, and enlarge the artwork when the signature or descriptor closes up.
+- **Physical proof:** centre the visible symbol, not its file canvas. Preserve clear space and inspect the final profile crop.
 
 ### Protect the shape and lettering [17]
 
@@ -154,7 +164,7 @@ Misuse examples: do not recolour the symbol; do not add a hard shadow; do not ad
 
 ### Photography, shadows and separation [19]
 
-- **First choice:** place the white logo on a dark, visually quiet area, or the colour logo on an opaque light-neutral panel.
+- **First choice:** place the white logo on a dark, visually quiet area, or the colour logo on an opaque Blush panel.
 - **If contrast changes:** move the logo or add a solid panel. Keep faces, hands, rings and important cultural details unobstructed.
 - **Limited exception:** a restrained shadow may help on moving footage, but must not become part of the master logo. Never rely on a shadow to rescue a busy image.
 
@@ -170,62 +180,63 @@ The signature lettering adds a personal gesture (intimacy); keep that gesture re
 
 | Background | Body text | Notes |
 |---|---|---|
-| Light Neutral | Wine | Berry carries headings, identity and primary actions. |
-| Berry / primary | Light Neutral | Use the supplied white logo. Keep information clear. |
-| Wine / support | Light Neutral | Use white artwork; reserve this field for limited contexts. |
-| Porcelain Blue / support | — | Use Wine for normal text. Blue is a supporting field, not reading text on the light base. |
+| Blush | Rosewood | Mulberry carries headings, identity and primary actions. |
+| Mulberry / primary | Blush | Use the supplied white logo. Keep information clear. |
+| Rosewood / support | Blush | Use white artwork; reserve this field for limited contexts. |
+| Silk Blue / support | — | Use Rosewood for normal text. Silk Blue is a supporting field, not reading text on the light base. |
 
-**The visual hierarchy:** Berry leads recognition. Light Neutral gives space. Blue supports. Wine carries quiet detail. Apply the exact foreground/background pair and actual text size — a contrast pass does not change a colour's role.
+**The visual hierarchy:** Mulberry leads recognition. Blush gives space. Silk Blue supports. Rosewood carries quiet detail. Apply the exact foreground/background pair and actual text size — a contrast pass does not change a colour's role.
 
-### The four-colour palette [22]
+### The five-colour palette [22]
 
 | Token | HEX | RGB | Role |
 |---|---|---|---|
-| Berry | `#BA176F` | 186 / 23 / 111 | **Primary** — brand recognition |
-| Porcelain Blue | `#CADDF0` | 202 / 221 / 240 | **Supporting** — quiet secondary fields |
-| Warm Wine | `#42110F` | 66 / 17 / 15 | **Dark support** — detailed reading |
-| Light Neutral | `#FFF3FD` | 255 / 243 / 253 | **Base** — open reading surfaces |
+| Mulberry | `#BA176F` | 186 / 23 / 111 | **Signature** — recognition and actions |
+| Silk Blue | `#CADDF0` | 202 / 221 / 240 | **Support** — quiet secondary fields |
+| Rosewood | `#42110F` | 66 / 17 / 15 | **Dark support** — detailed reading |
+| Blush | `#FFF3FD` | 255 / 243 / 253 | **Base** — open reading surfaces |
+| Tuxedo | `#231F20` | 35 / 31 / 32 | **Logo ink** — signature and select utility |
 
-No universal CMYK or Pantone match is approved — use a print profile plus a physical proof for each job. `#FFF3FD` replaces the earlier `#FCF4F0`. Black/white remain utility versions of the supplied logo.
+Tuxedo comes from the native RGB logo artwork; the supplied artwork and monochrome export files retain their own production values. No universal CMYK or Pantone match is approved — use a print profile plus a physical proof for each job.
 
 ### Colour roles, without a fixed quota [23]
 
-Light Neutral gives space; Berry leads the identity. Let the purpose set the balance: a detailed proposal may be mostly light, a signature cover may be mostly Berry — both should feel unmistakably Weddings. Lead recognition with Berry, let Blue support the composition and Wine carry clear, quiet detail. **No usage percentages are approved.** Review the whole sequence: Berry should be the signature colour, even when pale surfaces occupy more area.
+Blush gives space; Mulberry leads the identity. Let the purpose set the balance: a detailed proposal may be mostly light, a signature cover may be mostly Mulberry — both should feel unmistakably Weddings. Lead recognition with Mulberry, let Silk Blue support the composition and Rosewood carry clear, quiet detail. **No usage percentages are approved.** Review the whole sequence: Mulberry should be the signature colour, even when pale surfaces occupy more area.
 
 ### Colour behaviour by context [24]
 
 | Context | Behaviour |
 |---|---|
-| Website | Berry headings and action cues, light-neutral reading surfaces, restrained wine copy and occasional blue support panels. |
-| Proposals and documents | Light pages with generous space. Berry titles establish the hierarchy; wine carries supporting information. |
-| Social and campaigns | Vary the actual photographs. Pair light pieces with deliberate Berry brand moments; do not build a wine-led feed. |
+| Website | Mulberry headings and action cues, Blush reading surfaces, restrained Rosewood copy and occasional Silk Blue support panels. |
+| Proposals and documents | Light pages with generous space. Mulberry titles establish the hierarchy; Rosewood carries supporting information. |
+| Social and campaigns | Vary the actual photographs. Pair light pieces with deliberate Mulberry brand moments; do not build a Rosewood-led feed. |
 | Physical touchpoints | Use the same hierarchy on cards, bags and booths. Proof the material and ink before committing to production. |
 
 ### Readable colour combinations [25]
 
-- **First-choice brand pair:** Berry on Light Neutral for headings and actions, or Light Neutral on Berry. Test the final size and stroke.
-- **Supporting reading pair:** Wine on Light Neutral or Porcelain Blue. Keep Wine subordinate in the overall visual hierarchy.
-- **Avoid low contrast:** do not use Blue as reading text on Light Neutral, Light Neutral on Blue, or Wine/Berry for normal text.
+- **First-choice brand pair:** Mulberry on Blush for headings and actions, or Blush on Mulberry. Test the final size and stroke.
+- **Supporting reading pair:** Rosewood on Blush or Silk Blue. Keep Rosewood subordinate in the overall visual hierarchy.
+- **Avoid low contrast:** do not use Silk Blue text on Blush, Blush text on Silk Blue, or Rosewood with Mulberry for normal text.
 
 | Pair | Ratio |
 |---|---|
-| Berry on Light Neutral | 5.67:1 |
-| Light Neutral on Berry | 5.67:1 |
-| Wine on Light Neutral | 14.78:1 |
-| Wine on Porcelain Blue | 11.46:1 |
-| Berry on Porcelain Blue | 4.39:1 |
-| Light Neutral on Wine | 14.78:1 |
-| ⚠ Light Neutral on Blue | 1.29:1 — avoid |
+| Mulberry on Blush | 5.67:1 |
+| Blush on Mulberry | 5.67:1 |
+| Rosewood on Blush | 14.78:1 |
+| Rosewood on Silk Blue | 11.46:1 |
+| Mulberry on Silk Blue | 4.39:1 |
+| Blush on Rosewood | 14.78:1 |
+| ⚠ Blush on Silk Blue | 1.29:1 — avoid |
 
 Normal text needs 4.5:1; large text and essential graphics need 3:1. Thin calligraphy needs extra care at actual size.
 
 ### See the roles in context [26]
 
-Annotated application example: (1) **Original logo** — Berry in the supplied symbol, signature lettering intact; (2) **Brand headline** — Cormorant and Aletheia in Berry lead the visual identity; (3) **Reading text** — Jakarta in Wine carries supporting detail on Light Neutral; (4) **Primary action** — Light Neutral text on a Berry button gives a clear next step. Blue is optional support; Wine is not the visual lead.
+Annotated application example: (1) **Original logo** — Mulberry in the supplied symbol, signature lettering intact; (2) **Brand headline** — Cormorant and Aletheia in Mulberry lead the visual identity; (3) **Reading text** — Jakarta in Rosewood carries supporting detail on Blush; (4) **Primary action** — Blush text on a Mulberry button gives a clear next step. Silk Blue is optional support; Rosewood is not the visual lead.
 
 ### Digital colour and print production [27]
 
-- **Digital reference:** use the exact four HEX/RGB tokens in sRGB. Do not sample screenshots or generated mockups.
+- **Digital reference:** use the exact four HEX/RGB tokens (not Tuxedo) in sRGB. Do not sample screenshots or generated mockups.
 - **Process printing:** convert with the printer's agreed ICC profile and actual stock. No universal CMYK or Pantone equivalent is approved.
 - **Material proof:** approve a physical sample for coated stock, uncoated paper, fabric and signage. Record the substrate and finish.
 - **Dark fabric + white:** use the supplied white monochrome artwork, specifying opaque white ink or thread rather than process-paper white.
@@ -234,37 +245,44 @@ Annotated application example: (1) **Original logo** — Berry in the supplied s
 
 | Token | Job |
 |---|---|
-| Berry / signature | Primary recognition, editorial headings, calls to action and signature brand surfaces. Remains the main brand colour even when the base occupies more area. |
-| Porcelain Blue / support | Secondary panels, quiet divisions, supporting cards and occasional packaging surfaces. Use wine text on blue. |
-| Warm Wine / dark ink | Supporting body text, captions and functional detail. Keep large wine fields rare so they do not compete with Berry. Use Light Neutral for reversed copy. |
-| Light Neutral / base | The default reading surface and largest background area. `#FFF3FD` replaces the earlier `#FCF4F0` base. |
+| Mulberry | Signature colour for brand recognition, editorial headings, actions and key surfaces. |
+| Silk Blue | A secondary field for quiet panels, dividers and selected physical applications. |
+| Rosewood | Dark support for longer reading, captions and practical detail. Use large fields sparingly. |
+| Blush | The main light surface. Use for open layouts and for reversed copy on suitable dark fields. |
+| Tuxedo | The signature ink from the colour logo. Use for select utility copy and fine detail on light fields. |
+
+Use the original logo masters for all colour and monochrome variants.
 
 ### Decoration is not information [29]
 
-- **Decorative:** a pale blue field can frame a photograph on Light Neutral — the content must remain clear without that field.
-- **Functional:** a button boundary, chart series, essential icon or text needs sufficient contrast — use wine or a compliant berry treatment.
+- **Decorative:** a pale Silk Blue field can frame a photograph on Blush — the content must remain clear without that field.
+- **Functional:** a button boundary, chart series, essential icon or text needs sufficient contrast — use Rosewood or a compliant Mulberry treatment.
 - **Always label:** do not use colour alone to identify a package, status or action. Add a name, symbol, pattern or text label.
 
 ### Contrast limits for every pair [30]
 
 | Pair (both directions) | Ratio | WCAG result / use |
 |---|---|---|
-| Berry / Light Neutral | 5.67:1 | Normal text pass |
-| Wine / Light Neutral | 14.78:1 | Normal text pass |
-| Wine / Porcelain Blue | 11.46:1 | Normal text pass |
-| Berry / Porcelain Blue | 4.39:1 | Large text only |
-| Wine / Berry | 2.61:1 | No text / essential graphics |
-| Blue / Light Neutral | 1.29:1 | No text / essential graphics |
+| Mulberry / Silk Blue | 4.39:1 | Large text and essential graphics only |
+| Mulberry / Rosewood | 2.61:1 | Below text and essential graphics thresholds |
+| Mulberry / Blush | 5.67:1 | Normal text pass |
+| Mulberry / Tuxedo | 2.67:1 | Below text and essential graphics thresholds |
+| Silk Blue / Rosewood | 11.46:1 | Normal text pass |
+| Silk Blue / Blush | 1.29:1 | Below text and essential graphics thresholds |
+| Silk Blue / Tuxedo | 11.73:1 | Normal text pass |
+| Rosewood / Blush | 14.78:1 | Normal text pass |
+| Rosewood / Tuxedo | 1.02:1 | Below text and essential graphics thresholds |
+| Blush / Tuxedo | 15.13:1 | Normal text pass |
 
-WCAG 2.2: normal text 4.5:1; large text 3:1. Large means 18 pt regular / 14 pt bold at final size. Ratios use exact sRGB values.
+WCAG 2.2: normal text 4.5:1; large text 3:1. Ratios use exact sRGB values.
 
 ### Colour do's and don'ts [31]
 
 | Do | Avoid |
 |---|---|
-| Lead with Berry headings and signature fields. | Do not make Wine the main visual identity. |
+| Lead with Mulberry headings and signature fields. | Do not make Rosewood the main visual identity. |
 | Use exact solid palette values. | Do not sample colour from a lit photographic mockup. |
-| Use Wine text on Blue or Light Neutral. | Do not use pale Blue as reading text on Light Neutral. |
+| Use Rosewood text on Silk Blue or Blush. | Do not use pale Silk Blue as reading text on Blush. |
 | Keep brand fields distinct from natural photo colour. | Do not recolour skin or client details to match the palette. |
 | Label essential information and controls. | Do not rely only on hue for a value or status. |
 
@@ -272,7 +290,7 @@ Green and orange are not brand palette options. Natural photographic colours rem
 
 ### Review recognition across the whole set [32]
 
-Look beyond a single page — review the proposal, feed or campaign as a sequence; a quiet reading page can sit beside a stronger Berry statement. Distinguish image from identity — keep natural photograph colours intact, and judge brand recognition through artwork, headings, fields and actions. Check the reading layer — Wine supports detailed reading; a readable dark ink does not need to become the dominant brand surface. Use colour roles and visual hierarchy as the check; do not impose an unapproved percentage allocation.
+Look beyond a single page — review the proposal, feed or campaign as a sequence; a quiet reading page can sit beside a stronger Mulberry statement. Distinguish image from identity — keep natural photograph colours intact, and judge brand recognition through artwork, headings, fields and actions. Check the reading layer — Rosewood supports detailed reading; a readable dark ink does not need to become the dominant brand surface. Use colour roles and visual hierarchy as the check; do not impose an unapproved percentage allocation.
 
 ---
 
@@ -290,7 +308,7 @@ Cormorant: real weights (500–600); inspect pairs and line breaks; keep connect
 
 ### Specimens [34]
 
-Cormorant Garamond 500/600 for editorial headings; Aletheia Regular for short cursive accents only; Plus Jakarta Sans 400/500/600 for all practical reading. **Aletheia is a supplied commercial font — verify licence permissions for desktop, web, embedding and supplier use before shipping.**
+Cormorant Garamond 500/600 for editorial headings; Aletheia Regular for short cursive accents only; Plus Jakarta Sans 400/500/600 for all practical reading. **Shared exception:** Inter Regular is used only for the website-footer part of label, not for general Weddings communication. **Aletheia is a supplied commercial font — verify desktop, web, embedding and supplier permissions before distribution.**
 
 ### Sizes, weights and line heights [35]
 
@@ -311,14 +329,14 @@ Desktop website specimen: headline in Cormorant 500–600 (editorial structure, 
 
 - **Cormorant Garamond:** use the serif as the anchor — start with a decisive size and weight, and make deliberate line breaks.
 - **Aletheia / editorial accent:** use a short word or phrase; set the visible letters close to the serif; judge the flourishes rather than the font box.
-- **The formal tagline:** set *Thoughtfully curated* in Cormorant Garamond, centred below the complete logo with a clear, consistent gap.
+- **The formal tagline:** the logo alone is the default. Use the supplied serif slogan lockup only when the brand message adds value; keep its separator and alignment intact.
 
 One compact heading = a strong serif anchor + a single expressive accent. Optical balance first — no forced stretching or tracking.
 
 ### Editorial flair and handling [38]
 
 - **Typesetting:** left-align body paragraphs; keep line lengths comfortable; avoid widows, isolated words and justified text.
-- **Emphasis:** Berry establishes the heading; Wine carries detailed reading; use an underline for an inline link.
+- **Emphasis:** Mulberry establishes the heading; Rosewood carries detailed reading; use an underline for an inline link.
 - **Font handling:** use the real Cormorant, Aletheia and Jakarta files; embed fonts and inspect the exported result.
 - **Logo lettering:** the supplied signature and descriptor are fixed artwork. Aletheia is an accent font, not a replacement logo.
 
@@ -366,7 +384,7 @@ Select with purpose (the real moment for this particular story, preserving clien
 
 - **Photography:** use original approved images as the primary emotional layer — colour in photographs need not match the swatches.
 - **Typography:** use the selected serif/script pairing for expression, with Jakarta for the reading layer.
-- **Icons:** keep functional icons simple and consistent. Do not turn floral, heart or knot explorations into a new master logo. Four colours, real moments and considered detail do not approve a recurring decorative pattern or a new monogram.
+- **Icons:** keep functional icons simple and consistent. Do not turn floral, heart or knot explorations into a new master logo. Original logo, three typefaces, five colours, real moments and considered detail do not approve a recurring decorative pattern or a new monogram.
 
 ### Genuine moments and composed movement [46]
 
@@ -376,7 +394,7 @@ Select with purpose (the real moment for this particular story, preserving clien
 
 ### Choose one clear brand moment [47]
 
-Two sign-off treatments: **logo alone** (clean sign-off — preserve original artwork, clear space and sufficient recognition time) or **logo + Garamond tagline** (centre the complete unit, keep the tagline close, readable and aligned to the full artwork). Use one composed brand moment; check captions, platform overlays and recognition at the actual viewing size.
+Two sign-off treatments: **logo alone** (clean sign-off — preserve original artwork, clear space and sufficient recognition time) or **logo + slogan lockup** (use the slogan version only when stating the brand promise supports the introduction or closing; allow enough reading time). Use one composed brand moment; check captions, platform overlays and recognition at the actual viewing size.
 
 ---
 
@@ -384,22 +402,23 @@ Two sign-off treatments: **logo alone** (clean sign-off — preserve original ar
 
 ### A warm, light-led website [48]
 
-- **Berry remains visible:** carries main headings, identity cues and primary actions. Light Neutral keeps information open.
+- **Mulberry remains visible:** carries main headings, identity cues and primary actions. Blush keeps information open.
 - **Useful content:** show relevant Weddings work, explain confirmed services, use specific navigation and action labels.
-- **Complete experience:** match header and footer treatment; keep useful links and contact routes readable on desktop and mobile.
+- **Shared footer / website only:** entity left; links middle; *part of* + original Group artwork right. Mobile stacks entity, links, endorsement and then legal.
 
-Example nav: *Our story / Weddings / Journal / Contact*; hero actions *EXPLORE* and *GET IN TOUCH*. Services, contact details and launch copy need content review before release.
+Example nav: *Our story / Weddings / Journal / Contact*; hero action *Begin your story*. Content, navigation and legal placeholders require review.
 
 ### Responsive design and accessibility [49]
 
-- **Reading:** Wine body text on light surfaces, Light Neutral on Berry. Begin mobile body copy at 16–18 px.
-- **Actions + focus:** clear action labels, a visible keyboard focus state and readable boundaries. Confirm the exact colour pair.
-- **Interaction:** underline inline links; pair status with words or icons; give controls useful accessible names.
-- **Responsive identity:** recompose the layout for the screen while preserving the horizontal logo, clear space and meaningful photo details.
+- **Responsive order:** on mobile, stack the entity logo, links, endorsement and legal information, in that order. Keep 24 px side padding.
+- **Shared endorsement:** left-align *part of* with the original Group artwork. Inter Regular: 13 px, line height 1.2; 6 px gap. Keep Group artwork 136 px wide.
+- **Accessible links:** keep body text readable, controls visible and keyboard focus clear. Link the endorsement to `https://studiofive.group`.
+
+The legal fields shown are placeholders. Verify the Weddings legal entity and applicable links before launch.
 
 ### Journal covers: invite the story [50]
 
-Default article card: a clean photograph above the title and summary, with words kept as editable website text. Colour through context: Berry headings and the interface carry the brand, while natural colours in real wedding imagery are preserved. Creative flexibility: other readable layouts may overlay live text, keeping faces, hands and cultural details clear. Concept card titles are illustrative — obtain approved story names, credits and permission before publishing.
+Default article card: a clean photograph above the title and summary, with words kept as editable website text. Colour through context: Mulberry headings and the interface carry the brand, while natural colours in real wedding imagery are preserved. Creative flexibility: other readable layouts may overlay live text, keeping faces, hands and cultural details clear. Concept card titles are illustrative — obtain approved story names, credits and permission before publishing.
 
 ### Personal proposals and quotations [51]
 
@@ -413,9 +432,9 @@ This guidance does not approve a package, a price or another company's proposal 
 
 ### Presentation layout examples [52]
 
-- **Cover hierarchy:** original logo, couple or project title and one context line — Berry establishes the identity.
+- **Cover hierarchy:** original logo, couple or project title and one context line — Mulberry establishes the identity.
 - **Content hierarchy:** present one clear point with useful evidence, aligning heading, text and image to the same grid.
-- **Pace and rhythm:** use a deliberate Berry divider when useful; vary examples without repeating filler imagery.
+- **Pace and rhythm:** use a deliberate Mulberry divider when useful; vary examples without repeating filler imagery.
 
 ### Build the story before the slides [53]
 
@@ -461,9 +480,11 @@ Content model fields (not an approved offer — remove bracketed placeholders be
 
 ### Control colour and presentation rhythm [59]
 
-- **Light pages:** Light Neutral for detailed reading, with Berry headings and restrained wine body copy.
-- **Dark pages:** Berry for signature slides and emotional pauses, with light-neutral copy and the original white logo.
-- **Support:** blue as a calm secondary field — avoid alternating all four colours mechanically from page to page.
+- **Light pages:** Blush for detailed reading, with Mulberry headings and restrained Rosewood body copy.
+- **Dark pages:** Mulberry for signature slides and emotional pauses, with Blush copy and the original white logo.
+- **Support:** Silk Blue as a calm secondary field — avoid alternating all five colours mechanically from page to page.
+
+Keep Group endorsement out of decks. Use Weddings identity, the exact palette and a clear presentation rhythm.
 
 ### Check the exported deck before release [60]
 
@@ -487,13 +508,13 @@ Illustrative project summary fields: purpose, audience, deliverables, timeline, 
 
 ### Documents and client cards (stationery) [62]
 
-- **Documents:** Light Neutral for reading, Berry headings, Jakarta body text; repeat header and contact placement.
-- **Client cards:** Berry carries the identity face; Light Neutral carries a personal note or confirmed contact information.
+- **Documents:** Blush for reading, Mulberry headings, Jakarta body text; repeat header and contact placement.
+- **Client cards:** Mulberry carries the identity face; Blush carries a personal note or confirmed contact information.
 - **Print production:** confirm trim, bleed, stock and finish; preserve vectors and proof small text and colour.
 
 ### Posters and campaign graphics [63]
 
-Example copy: "Begin your story" / "Your day, considered." Apply the same colour-role and typography hierarchy as everywhere else — Berry leads, Light Neutral gives space.
+Example copy: "Begin your story" / "Your day, considered." Apply the same colour-role and typography hierarchy as everywhere else — Mulberry leads, Blush gives space.
 
 ### Email governance [64]
 
@@ -504,7 +525,7 @@ Example copy: "Begin your story" / "Your day, considered." Apply the same colour
 
 ### Generic and staff signatures [65]
 
-Fixed structure: left = original horizontal logo; right = sender, full company name (STUDIO FIVE WEDDINGS) and verified contact fields (E / M / W, e.g. `studiofiveweddings.com`). Generic signature uses the approved Weddings sender and entity inbox. Staff signature uses assigned staff details, live links and a system sans fallback — keep ornamental typography out of functional email. **Contact fields in the book are placeholders pending verification — no Corp/Spaces legal, email or address data is inherited.**
+Fixed structure: left = original horizontal logo; right = sender, full company name (STUDIO FIVE WEDDINGS) and verified contact fields (E / M / W, e.g. `studiofiveweddings.com`). Generic signature uses the approved Weddings sender and entity inbox. Staff signature uses assigned staff details, live links and a system sans fallback — keep ornamental typography out of functional email. **Contact fields in the book are placeholders pending verification. No Group endorsement in email signatures; no inherited Corp/Spaces legal or contact data.**
 
 ### Social graphics and stories [66]
 
@@ -527,20 +548,20 @@ Preview the actual exported output, not only a large artboard. Check both the st
 - **Composition:** use a deliberate grid (align headline, body and image to shared edges, begin with a useful phone preview and generous outer space); separate reading levels (headline / information / next action); protect space and focus (one main idea — edit or split the post before shrinking essential text or crowding the photograph). Use actual 1080 × 1350 source artwork for feed delivery. [69]
 - **Storytelling formats:** moment (real wedding — genuine image when the relationship or moment is the story), detail (tactile experience — a meaningful detail or material), type (point of view — a short considered statement when a photograph adds no value), evidence (experience — a result or quote only with source and publication permission), explain (next steps — show process when sequence/preparation/timing matters), conversation (care — ask a helpful question that makes the couple's next step easier). Format families, not a posting rota. [70]
 - **Image quality:** photographs carry human truth (genuine people, preserved skin tones, restrained retouching); objects carry an idea (tactile materials, clean edges, believable finishing); keep a related material family (match camera perspective, texture, light direction, shadow softness across concepts); use depth with restraint; refine the composite (match perspective and contact shadows); keep the scene clean (avoid busy sets, excessive gloss, default glass effects, floating decoration, unrelated props). [71]
-- **Colour & coherence:** follow the colour system (Berry primary, Light Neutral space, Blue support, Wine quiet detail); use supporting colour deliberately (a Blue panel can organise the story — it need not appear in every post); keep meaning readable (never rely only on colour for status/action/essential information); build a rhythm, not a puzzle (vary image scales and formats — each post works alone and in the feed); keep recognition in the design (type, Berry, photographic quality and spacing carry identity); review the individual and the feed. [72]
+- **Colour & coherence:** follow the colour system (Mulberry primary, Blush space, Silk Blue support, Rosewood quiet detail); use supporting colour deliberately (a Silk Blue panel can organise the story — it need not appear in every post); keep meaning readable (never rely only on colour for status/action/essential information); build a rhythm, not a puzzle (vary image scales and formats — each post works alone and in the feed); keep recognition in the design (type, Mulberry, photographic quality and spacing carry identity); review the individual and the feed. [72]
 
 ### Social video covers [73–75]
 
-- **Foundation:** one idea leads (a genuine wedding moment and a short relevant title); keep people authentic; give the headline priority (Cormorant with a restrained Aletheia phrase, practical details in Jakarta); compose with intention (shared alignment edges, breathing room, faces/hands/cultural details unobstructed); keep colour purposeful (Berry leads, Light Neutral for space, Blue as support, Wine for detail); brand quietly and consistently. [73]
+- **Foundation:** one idea leads (a genuine wedding moment and a short relevant title); keep people authentic; give the headline priority (Cormorant with a restrained Aletheia phrase, practical details in Jakarta); compose with intention (shared alignment edges, breathing room, faces/hands/cultural details unobstructed); keep colour purposeful (Mulberry leads, Blush for space, Silk Blue as support, Rosewood for detail); brand quietly and consistently. [73]
 - **Examples:** refine the finish (match light, perspective, shadows); use the right source (original photographs, full-size scenes, editable type for headings); review on a phone (headline at a glance, people/moment/logo clear). [74]
-- **Framed direction (9:16):** connect the moment and the frame (genuine photograph, purposeful crop, a quiet frame can give the title room without covering important details); keep the colour roles clear (Berry type or a Berry title panel, Blue supporting, Wine for detail); anchor the original identity (logo in a quiet lower area with clear space). A starting concept, not a fixed campaign template. [75]
+- **Framed direction (9:16):** connect the moment and the frame (genuine photograph, purposeful crop, a quiet frame can give the title room without covering important details); keep the colour roles clear (Mulberry type or a Mulberry title panel, Silk Blue supporting, Rosewood for detail); anchor the original identity (logo in a quiet lower area with clear space). A starting concept, not a fixed campaign template. [75]
 
 ### YouTube thumbnails [76–81]
 
 - **Direction:** subject + story + short title — main subject (couple or relevant person, recognisable), supporting visual (one meaningful detail only when it explains the story), short headline (name the feeling or subject concisely, complementing rather than repeating the video title). Use genuine photographs or video frames — concepts do not constitute footage or evidence of a completed wedding. [76]
 - **Imagery:** preserve the person (faithful facial features, skin tone, age, hair, clothing, body proportions); match the emotion (genuine expression, never manufactured); adapt around the photograph (work with the actual pose, move the title or select another source when needed); use a clear story detail (a real object, location or comparison — avoid unrelated visual metaphors); handle material concepts carefully (credible paper/fabric/floral/spatial details, clearly labelled when generated); composite believably (match perspective, light, depth, contact shadows). [77]
-- **Type & colour:** one headline treatment (Cormorant for the editorial phrase, Aletheia only where the wording supports it); protect reading order (short title, one clear hierarchy, confirm readability at actual thumbnail size); use readable pairs (Berry on Light Neutral or Light Neutral on Berry; Wine supports reading on light surfaces); follow the colour roles (keep Berry recognisable without recolouring people, venues or objects); give Blue a useful, secondary role; keep backgrounds disciplined (Light Neutral, readable Berry fields or a quiet photo crop; limit large Wine backgrounds). [78]
-- **Composition:** three layouts — A/message left (meaningful image right, headline separate from faces), B/image first (real moment leads, title in a quiet frame below), C/brand statement (a short phrase leads on Berry when an image adds no useful detail). [79]
+- **Type & colour:** one headline treatment (Cormorant for the editorial phrase, Aletheia only where the wording supports it); protect reading order (short title, one clear hierarchy, confirm readability at actual thumbnail size); use readable pairs (Mulberry on Blush or Blush on Mulberry; Rosewood supports reading on light surfaces); follow the colour roles (keep Mulberry recognisable without recolouring people, venues or objects); give Silk Blue a useful, secondary role; keep backgrounds disciplined (Blush, readable Mulberry fields or a quiet photo crop; limit large Rosewood backgrounds). [78]
+- **Composition:** three layouts — A/message left (meaningful image right, headline separate from faces), B/image first (real moment leads, title in a quiet frame below), C/brand statement (a short phrase leads on Mulberry when an image adds no useful detail). [79]
 - **Logo & spacing:** a calm brand position (quiet readable field, coherent position/scale across a series); preserve original artwork (no cropping, tracing or retyping, room for all flourishes); protect preview crops (check subject, title, logo and interface overlays at actual viewing size). [80]
 - **Final check:** phone size (identify the story and read essential words at reduced preview); crop and context (platform crops, duration badges, grid previews, nearby posts); accuracy (names, imagery and title match the film — avoid clickbait or implied client statements). [81]
 
@@ -550,11 +571,11 @@ Horizontal identity (original horizontal logo on a quiet readable field, tagline
 
 ### Merchandise [83]
 
-Back print (supplied complete logo at legible scale); small placements (clear original symbol or lockup, test fine strokes on actual embroidery/print process); **client correction on record: remove "EST 2017" — *Studio Five* must dominate *Weddings*; keep "Thoughtfully curated"; approve any additional shirt copy; centre the tagline below the logo.**
+Back print (supplied complete logo at legible scale; if developing a separate typographic shirt graphic, use Garamond for the tagline and make *Studio Five* more prominent than *Weddings*); small placements (clear original symbol or lockup, test fine strokes on actual embroidery/print process); **default — keep it simple: use the plain logo for routine clothing; add the slogan only for a specific brand message, with room to read it and a supplier proof. Do not add "EST 2017."**
 
 ### Physical brand experiences (environments) [84]
 
-Start with the experience (thoughtful welcome, useful conversation, circulation/seating/accessibility); carry the same identity (Berry leads the booth or client packaging, Light Neutral gives space, Blue supports selected physical surfaces); prepare actual production files (original vector artwork, supplier drawings, confirmed stock/dimensions/materials/physical colour proofs).
+Start with the experience (thoughtful welcome, useful conversation, circulation/seating/accessibility); carry the same identity (Mulberry leads the booth or packaging, Blush gives space, Silk Blue supports selected physical surfaces); prepare actual production files (original vector artwork, supplier drawings, confirmed stock/dimensions/materials/physical colour proofs).
 
 ---
 
@@ -568,19 +589,18 @@ Start with the experience (thoughtful welcome, useful conversation, circulation/
 
 ### Implementation checklist [86]
 
-- **Web + profiles:** apply the current palette, fonts, artwork and useful contact routes; review desktop, mobile and profile crops.
-- **Templates + email:** update proposals, documents, social formats and signatures with verified fields and consistent hierarchy.
-- **Physical materials:** confirm garment, paper, packaging and booth artwork with original vectors and a physical supplier proof.
-
-Use the supplied descriptor revision and Berry symbol, pending production sign-off. Retain original symbol and signature paths. Use `#FFF3FD` as the light base.
+- **Identity:** use the current Weddings logo revision, exact palette and selected fonts. Preserve the original symbol and Studio Five artwork.
+- **Website + profiles:** build the three-zone footer with original Group artwork, Inter label and `studiofive.group` link. On mobile: entity, links, endorsement, legal; 24 px side padding.
+- **Templates + email:** keep Group endorsement out of decks and email signatures. Update templates with verified Weddings details and consistent hierarchy.
+- **Physical materials:** use original vector artwork and supplier drawings. Confirm garments, stock, finishing and colour with a physical proof.
 
 ### The everyday brand check [87]
 
 - **Logo:** supplied current artwork, correct variant, proportions and clear space — no unapproved replacements.
-- **Colour:** Berry is primary; Light Neutral creates space; Blue supports and Wine carries detailed reading.
-- **Type + spacing:** Cormorant and Aletheia form the heading, Jakarta carries all practical text, keep clear group gaps.
-- **Message + imagery:** assured, warm, experiential, energetic, trustworthy and attentive; use genuine relevant work.
-- **Release:** inspect the actual export; verify client details and permissions; approve physical proofs where needed.
+- **Colour:** Mulberry is primary. Blush creates space; Silk Blue supports and Rosewood carries detailed reading.
+- **Type + spacing:** use the three Weddings families in their roles. Inter Regular is only for the shared website-footer part of label.
+- **Message + imagery:** assured, warm, experiential, energetic, trustworthy and attentive. Use genuine relevant work.
+- **Release:** check the export, permissions and supplier proof. On websites only, verify the three-zone footer, original Group art and `studiofive.group` link.
 
 ### Read the rules consistently [88]
 
@@ -591,16 +611,16 @@ Use the supplied descriptor revision and Berry symbol, pending production sign-o
 
 ### Use the book and original assets [89]
 
-- **Use the correct entity:** apply this book to Weddings. Corp and Spaces provide structural references only; their content is not part of this identity.
+- **Use the correct entity:** Weddings keeps its own identity. The Group endorsement is a separate shared component, confined to the website footer — never merge it into the Weddings logo, a deck or an email signature. Corp and Spaces provide structural references only; their content is not part of this identity.
 - **Supply authoritative files:** use the original vector logo crops, selected font files and unchanged photographs; keep a source and permission record.
 - **Preserve the original:** the supplied logo is retained for this edition. Do not substitute the earlier SFW explorations or recreate the signature.
 
-Master artwork / source record: primary is the requested revision using the supplied *Original Logo Garamond Berry* vector PDF — preserve the original symbol and Studio Five artwork. Adaptation studies (horizontal and reversed examples) need master-file verification and production sign-off. Font files: use the actual Cormorant Garamond, Aletheia Regular and Plus Jakarta Sans files — confirm licence permissions. **This book is a review edition** — retain the source, version and approval record with the final production artwork.
+Master artwork / source record: primary is the requested revision — use the supplied colour logo master as vector artwork, preserving the original symbol and Studio Five artwork. Adaptation studies (horizontal and reversed examples) need master-file verification and production sign-off. Font files: use the actual Cormorant Garamond, Aletheia Regular and Plus Jakarta Sans files — confirm licence permissions. **This book is a review edition** — retain the source, version and approval record with the final production artwork.
 
 ### Apply, verify and release [90]
 
 1. **Identify** — confirm the audience, purpose, format and output size; start with the relevant Weddings application.
-2. **Apply** — use the original logo, exact palette and selected fonts; preserve Berry's primary role.
+2. **Apply** — use the original logo, exact palette and selected fonts; preserve Mulberry's primary role.
 3. **Review** — check hierarchy, alignment, group spacing, clear space, photo crops and text contrast.
 4. **Validate** — verify names, services, fees, dates, contacts, source credits and publication permissions.
 5. **Release** — inspect the final file, approve necessary material proofs, record the final decision and version.
@@ -611,27 +631,27 @@ Master artwork / source record: primary is the requested revision using the supp
 
 ### One identity across the experience [91]
 
-Each application has a different purpose (proposal / Weddings identity, client experience, Berry / primary brand moment), but all preserve the original logo, Weddings typography, colour roles and clear hierarchy.
+Each application has a different purpose (proposal / Weddings identity, client experience, Mulberry / primary brand moment), but all preserve the original logo, Weddings typography, colour roles and clear hierarchy.
 
 ### A considered digital presence [92]
 
-Light Neutral gives clarity (useful detail, navigation and the next action share a clear hierarchy); Berry carries identity (the supplied symbol, composed heading and primary action establish recognition); Weddings throughout (approved copy, clear contact routes and mobile hierarchy).
+Blush gives clarity (useful detail, navigation and the next action share a clear hierarchy); Mulberry carries identity (the supplied symbol, composed heading and primary action establish recognition); endorse in the footer (original Group artwork and the exact shared label, kept out of the header and permanent logo).
 
 ### Creative, considered collateral (print) [93]
 
-A considered kit — frame bag, client card and supporting information each have distinct jobs within one identity. Material with purpose — Berry surfaces and pale stock carry the brand; keep texture and finishing tactile and restrained. Production artwork — original vectors and final-size layouts govern; approve the actual material and colour proof.
+A considered kit — frame bag, client card and supporting information each have distinct jobs within one identity. Material with purpose — Mulberry surfaces and pale stock carry the brand; keep texture and finishing tactile and restrained. Production artwork — original vectors and final-size layouts govern; approve the actual material and colour proof.
 
 ### A personal first impression (business card) [94]
 
-Berry / primary identity side; Light Neutral / personal note side (e.g. "A note, just for you. Thank you for sharing your story with us. We look forward to the moments ahead."). Use original artwork, a verified message and approved stock/colour before production.
+Mulberry / primary identity side; Blush / personal note side (e.g. "A note, just for you. Thank you for sharing your story with us. We look forward to the moments ahead."). Use original artwork, a verified message and approved stock/colour before production.
 
 ### A subject, an action or a clear welcome (social) [95]
 
-Subject first (one meaningful subject and a useful next action take priority); consistent identity (Cormorant and Aletheia lead, Jakarta explains, Berry anchors the composition); considered application (respect genuine imagery, platform crops and text contrast, use a quiet logo position where needed).
+Subject first (one meaningful subject and a useful next action take priority); consistent identity (Cormorant and Aletheia lead, Jakarta explains, Mulberry anchors the composition); considered application (respect genuine imagery, platform crops and text contrast, use a quiet logo position where needed).
 
 ### Where wedding stories begin (brand experience) [96]
 
-Concept wedding booth — a proposed Berry-led welcome space with original logo artwork overlaid. Not a completed facility or supplier build drawing.
+Concept wedding booth — a proposed Mulberry-led welcome space with original logo artwork overlaid. Not a completed facility or supplier build drawing.
 
 ---
 
@@ -649,10 +669,10 @@ Use all core checks and the checks for your format. A tick confirms an actual ch
 
 | Check | What to confirm |
 |---|---|
-| Logo | Supplied original artwork, correct variant, proportions and clear space. |
-| Colour | Berry leads; exact palette values and readable pairs; Wine stays supporting. |
+| Logo | Selected P1 or 02 master, correct colour, proportions and clear space. |
+| Colour | Mulberry leads; exact palette values and readable pairs; Rosewood stays supporting. |
 | Type | Cormorant, Aletheia and Jakarta in their assigned roles and actual weights. |
-| Tagline | "Thoughtfully curated", spelled consistently and placed with purpose. |
+| Tagline | Optional: use only when the message adds value. Otherwise choose the plain logo. Check the supplied slogan lockup. |
 | Message | Warm, assured, experiential, energetic, trustworthy and attentive. |
 | Imagery | Genuine, relevant work with correct context, credits and permission. |
 | Layout | Clear hierarchy, shared edges, related groups and generous space. |
@@ -665,9 +685,9 @@ Use "N/A" only when an element is genuinely absent.
 | Element | Keep fixed | Designers may adapt |
 |---|---|---|
 | Logo | Master geometry, proportions and original lettering. | Approved variant, size and placement. |
-| Colour | Exact palette and roles; Berry as primary. | Amount of support colour for the context. |
+| Colour | Exact palette and roles; Mulberry as primary. | Amount of support colour for the context. |
 | Type | Selected families and assigned roles. | Scale, line breaks and a considered pairing. |
-| Tagline | "Thoughtfully curated." | Use when it adds clarity or feeling. |
+| Tagline | *Thoughtfully curated.* | Use when it adds clarity or feeling. |
 | Imagery | Faithful source, permission and honest context. | Selection, crop and composition. |
 | Layout | Readable hierarchy, shared edges and space. | Image-led, statement-led or information-led. |
 
@@ -677,12 +697,12 @@ An attractive composition can still break a rule. Resolve uncertainty with the b
 
 | Format | Check |
 |---|---|
-| Website | Desktop/mobile, actual reading size, contrast, keyboard focus, clear actions. |
-| Presentation | Purpose, density, aligned columns, group gaps, slide-to-slide rhythm. |
-| Social + covers | One useful subject, a readable hook, preview crops, platform overlays. |
-| Video | Captions, reading time, licensed sound, motion, logo recognition time. |
-| Print + merchandise | Process, bleed, trim, safe margins, a physical colour/material proof. |
-| Photography + concepts | Show actual work honestly; label proposed materials or spatial concepts. |
+| Website | Footer: entity, links, *part of* + original Group art. Inter 13 px / 1.2; 6 px gap; Group 136 px. Check `studiofive.group`. Mobile: entity, links, endorsement, legal; 24 px sides. |
+| Presentation | Purpose, hierarchy, aligned columns and slide rhythm. Group endorsement does not belong in a deck. |
+| Social + covers | One useful subject, a readable hook, preview crops and platform overlays. |
+| Video | Captions, reading time, licensed sound, motion and the recognition time of the logo. |
+| Print + merchandise | Confirm process, bleed, trim, safe margins and a physical colour/material proof. |
+| Photography + concepts | Show actual work honestly and label proposed materials or spatial concepts. |
 
 ### Review the export. Make a decision. [101]
 
@@ -690,4 +710,4 @@ An attractive composition can still break a rule. Resolve uncertainty with the b
 
 **02 / Design quality:** message understood quickly (can someone identify the point without an explanation?); hierarchy and balance work (reading order, emphasis, alignment, optical balance); works at actual viewing size (review on the intended phone, screen or physical proof).
 
-**Verdicts:** **READY** (checks passed) · **REVISE** (a rule is broken or the message is unclear) · **CLARIFY** (no agreed rule fits). The maker checks rules; the reviewer assesses communication quality. Record unresolved decisions instead of inventing approval.
+**READY** — checks passed. **REVISE** — rule broken or message unclear. **CLARIFY** — no agreed rule fits. The maker checks rules; the reviewer assesses communication quality. Record unresolved decisions instead of inventing approval.
